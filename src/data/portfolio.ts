@@ -179,8 +179,8 @@ export const ABOUT_DATA = {
         en: "End-to-end operations, costing, inventory & production",
       },
       period: {
-        es: "2025 – Actualidad",
-        en: "2025 – Present",
+        es: "2020 – Actualidad",
+        en: "2020 – Present",
       },
     },
     {
@@ -640,7 +640,7 @@ export const EXPERIENCE_HEADER = {
 export const EXPERIENCES: ExperienceItem[] = [
   {
     id: "sublisil",
-    period: { es: "2025 – ACTUALIDAD", en: "2025 – PRESENT" },
+    period: { es: "2020 – ACTUALIDAD", en: "2020 – PRESENT" },
     role: {
       es: "Fundador y Responsable Operativo",
       en: "Founder & Operations Lead",
