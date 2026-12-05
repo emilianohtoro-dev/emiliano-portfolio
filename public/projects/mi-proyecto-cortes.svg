@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" fill="none">
+  <defs>
+    <linearGradient id="bg-cortes" x1="0" y1="0" x2="640" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050816" />
+      <stop offset="100%" stop-color="#0c142d" />
+    </linearGradient>
+  </defs>
+  <rect width="640" height="320" fill="url(#bg-cortes)" />
+  <circle cx="480" cy="140" r="140" fill="#2563eb" fill-opacity="0.16" />
+  <!-- Web client window -->
+  <rect x="48" y="64" width="210" height="192" rx="14" fill="#0b132b" stroke="#3b82f6" stroke-opacity="0.35" stroke-width="1.5" />
+  <circle cx="72" cy="86" r="4" fill="#475569" />
+  <circle cx="86" cy="86" r="4" fill="#475569" />
+  <circle cx="100" cy="86" r="4" fill="#3b82f6" />
+  <text x="68" y="122" fill="#f8fafc" font-family="sans-serif" font-size="15" font-weight="700">Mi Proyecto Cortes</text>
+  <rect x="68" y="140" width="170" height="24" rx="6" fill="#111d42" />
+  <rect x="68" y="174" width="170" height="24" rx="6" fill="#111d42" />
+  <rect x="68" y="210" width="94" height="26" rx="8" fill="#2563eb" />
+  <text x="115" y="227" text-anchor="middle" fill="#ffffff" font-family="monospace" font-size="11">POST /api</text>
+  <!-- Connection line -->
+  <path d="M 268 160 L 368 160" stroke="#60a5fa" stroke-width="2.5" stroke-dasharray="6 5" />
+  <circle cx="318" cy="160" r="14" fill="#172554" stroke="#60a5fa" stroke-width="1.5" />
+  <text x="318" y="164" text-anchor="middle" fill="#93c5fd" font-family="monospace" font-size="10">HTTP</text>
+  <!-- Render Cloud & Python Backend -->
+  <rect x="378" y="64" width="214" height="192" rx="14" fill="#0b132b" stroke="#60a5fa" stroke-opacity="0.45" stroke-width="1.5" />
+  <rect x="402" y="88" width="90" height="24" rx="12" fill="#2563eb" fill-opacity="0.2" stroke="#60a5fa" stroke-opacity="0.5" />
+  <text x="447" y="104" text-anchor="middle" fill="#93c5fd" font-family="monospace" font-size="11" font-weight="700">RENDER</text>
+  <text x="402" y="142" fill="#f8fafc" font-family="monospace" font-size="14" font-weight="700">Python Backend</text>
+  <text x="402" y="166" fill="#94a3b8" font-family="monospace" font-size="11">status: 200 OK</text>
+  <rect x="402" y="186" width="166" height="44" rx="8" fill="#111d42" />
+  <circle cx="420" cy="208" r="5" fill="#22c55e" />
+  <text x="434" y="212" fill="#cbd5e1" font-family="monospace" font-size="11">Cloud Service Live</text>
+</svg>

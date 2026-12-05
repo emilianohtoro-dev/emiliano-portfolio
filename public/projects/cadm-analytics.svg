@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" fill="none">
+  <defs>
+    <linearGradient id="bg-cadm" x1="0" y1="0" x2="640" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050816" />
+      <stop offset="100%" stop-color="#0d1736" />
+    </linearGradient>
+    <radialGradient id="glow-cadm" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#2563eb" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="640" height="320" fill="url(#bg-cadm)" />
+  <circle cx="470" cy="160" r="170" fill="url(#glow-cadm)" />
+  <!-- Basketball half-court geometry on right -->
+  <g stroke="#2563eb" stroke-opacity="0.35" stroke-width="2">
+    <rect x="340" y="32" width="260" height="256" rx="12" fill="#091128" fill-opacity="0.6" />
+    <path d="M 380 32 L 380 120 A 90 90 0 0 0 560 120 L 560 32" />
+    <rect x="425" y="32" width="90" height="110" />
+    <circle cx="470" cy="142" r="36" stroke-dasharray="5 5" />
+    <circle cx="470" cy="64" r="10" stroke="#60a5fa" stroke-opacity="0.8" />
+  </g>
+  <!-- Quadrant scatter dots -->
+  <line x1="360" y1="215" x2="580" y2="215" stroke="#60a5fa" stroke-opacity="0.25" stroke-dasharray="4 4" />
+  <line x1="470" y1="165" x2="470" y2="275" stroke="#60a5fa" stroke-opacity="0.25" stroke-dasharray="4 4" />
+  <circle cx="415" cy="195" r="5" fill="#60a5fa" />
+  <circle cx="445" cy="235" r="4" fill="#94a3b8" />
+  <circle cx="505" cy="188" r="6" fill="#3b82f6" />
+  <circle cx="535" cy="202" r="5" fill="#60a5fa" />
+  <circle cx="495" cy="245" r="4" fill="#38bdf8" />
+  <!-- Left KPI UI card -->
+  <rect x="36" y="38" width="272" height="244" rx="14" fill="#0b132b" stroke="#2563eb" stroke-opacity="0.35" stroke-width="1.5" />
+  <text x="56" y="72" fill="#60a5fa" font-family="monospace" font-size="11" font-weight="700" letter-spacing="1.5">FEBAMBA · CABB PIPELINE</text>
+  <text x="56" y="102" fill="#f8fafc" font-family="sans-serif" font-size="20" font-weight="700">C.A.D.M. Analytics</text>
+  <!-- KPI metric boxes -->
+  <rect x="56" y="122" width="108" height="62" rx="10" fill="#111d42" stroke="#60a5fa" stroke-opacity="0.2" />
+  <text x="70" y="144" fill="#94a3b8" font-family="monospace" font-size="11">TS%</text>
+  <text x="70" y="170" fill="#f8fafc" font-family="sans-serif" font-size="22" font-weight="700">61.4%</text>
+  <rect x="178" y="122" width="110" height="62" rx="10" fill="#111d42" stroke="#60a5fa" stroke-opacity="0.2" />
+  <text x="192" y="144" fill="#94a3b8" font-family="monospace" font-size="11">VAL/40m</text>
+  <text x="192" y="170" fill="#60a5fa" font-family="sans-serif" font-size="22" font-weight="700">+18.7</text>
+  <!-- Export pills -->
+  <rect x="56" y="206" width="70" height="26" rx="13" fill="#2563eb" fill-opacity="0.2" stroke="#3b82f6" stroke-opacity="0.5" />
+  <text x="91" y="223" text-anchor="middle" fill="#93c5fd" font-family="monospace" font-size="11">.XLSX</text>
+  <rect x="136" y="206" width="66" height="26" rx="13" fill="#2563eb" fill-opacity="0.2" stroke="#3b82f6" stroke-opacity="0.5" />
+  <text x="169" y="223" text-anchor="middle" fill="#93c5fd" font-family="monospace" font-size="11">.PDF</text>
+  <rect x="212" y="206" width="76" height="26" rx="13" fill="#1e293b" stroke="#475569" stroke-opacity="0.5" />
+  <text x="250" y="223" text-anchor="middle" fill="#cbd5e1" font-family="monospace" font-size="11">7 MODS</text>
+  <rect x="56" y="248" width="232" height="8" rx="4" fill="#172554" />
+  <rect x="56" y="248" width="174" height="8" rx="4" fill="#3b82f6" />
+</svg>

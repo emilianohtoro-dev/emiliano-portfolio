@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" fill="none">
+  <defs>
+    <linearGradient id="bg-strong" x1="0" y1="0" x2="640" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050816" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+  </defs>
+  <rect width="640" height="320" fill="url(#bg-strong)" />
+  <circle cx="520" cy="80" r="140" fill="#2563eb" fill-opacity="0.14" />
+  <!-- Left workout routine builder -->
+  <rect x="38" y="34" width="330" height="252" rx="14" fill="#0b132b" stroke="#3b82f6" stroke-opacity="0.32" stroke-width="1.5" />
+  <text x="60" y="66" fill="#60a5fa" font-family="monospace" font-size="11" font-weight="700" letter-spacing="1.4">STRONG TRAINING · ROUTINE BUILDER</text>
+  <!-- Muscle chips -->
+  <rect x="60" y="84" width="76" height="26" rx="13" fill="#2563eb" />
+  <text x="98" y="101" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="11" font-weight="600">Empuje</text>
+  <rect x="146" y="84" width="76" height="26" rx="13" fill="#172554" stroke="#3b82f6" stroke-opacity="0.4" />
+  <text x="184" y="101" text-anchor="middle" fill="#93c5fd" font-family="sans-serif" font-size="11">Tracción</text>
+  <rect x="232" y="84" width="76" height="26" rx="13" fill="#172554" stroke="#3b82f6" stroke-opacity="0.4" />
+  <text x="270" y="101" text-anchor="middle" fill="#93c5fd" font-family="sans-serif" font-size="11">Piernas</text>
+  <!-- Exercise rows -->
+  <rect x="60" y="128" width="286" height="40" rx="8" fill="#111d42" />
+  <text x="76" y="153" fill="#f8fafc" font-family="sans-serif" font-size="13" font-weight="600">Press Banca Plano</text>
+  <text x="292" y="153" fill="#60a5fa" font-family="monospace" font-size="12">4x8</text>
+  <rect x="60" y="178" width="286" height="40" rx="8" fill="#111d42" />
+  <text x="76" y="203" fill="#f8fafc" font-family="sans-serif" font-size="13" font-weight="600">Press Militar</text>
+  <text x="285" y="203" fill="#60a5fa" font-family="monospace" font-size="12">3x10</text>
+  <rect x="60" y="228" width="286" height="40" rx="8" fill="#111d42" />
+  <text x="76" y="253" fill="#f8fafc" font-family="sans-serif" font-size="13" font-weight="600">Fondos en Paralelas</text>
+  <text x="285" y="253" fill="#60a5fa" font-family="monospace" font-size="12">3x12</text>
+  <!-- Right A4 PDF preview card -->
+  <rect x="404" y="46" width="196" height="228" rx="12" fill="#0f172a" stroke="#60a5fa" stroke-opacity="0.45" stroke-width="1.5" />
+  <rect x="424" y="68" width="64" height="22" rx="6" fill="#2563eb" fill-opacity="0.25" stroke="#60a5fa" stroke-opacity="0.6" />
+  <text x="456" y="83" text-anchor="middle" fill="#93c5fd" font-family="monospace" font-size="11" font-weight="700">PDF A4</text>
+  <line x1="424" y1="110" x2="578" y2="110" stroke="#334155" stroke-width="2" />
+  <rect x="424" y="128" width="154" height="10" rx="5" fill="#1e293b" />
+  <rect x="424" y="148" width="126" height="10" rx="5" fill="#1e293b" />
+  <rect x="424" y="168" width="142" height="10" rx="5" fill="#1e293b" />
+  <!-- Stylized dumbbell -->
+  <g transform="translate(454 206)">
+    <rect x="0" y="8" width="10" height="28" rx="3" fill="#3b82f6" />
+    <rect x="12" y="4" width="10" height="36" rx="3" fill="#60a5fa" />
+    <rect x="22" y="19" width="52" height="6" rx="3" fill="#93c5fd" />
+    <rect x="74" y="4" width="10" height="36" rx="3" fill="#60a5fa" />
+    <rect x="86" y="8" width="10" height="28" rx="3" fill="#3b82f6" />
+  </g>
+</svg>
